@@ -1,0 +1,19 @@
+Feature_ID,Feature_Name,Description,Module,Priority,Status,Implementation_File,Completed
+F001,Lead Discovery Agent,Orchestrates all connectors to find companies with AI demand signals,LeadDiscovery,HIGH,DONE,agents/lead_discovery_agent.py,TRUE
+F002,Funding Monitor,Detect startups raising funding via Crunchbase and news RSS,LeadDiscovery,HIGH,DONE,connectors/funding_monitor.py,TRUE
+F003,GitHub Signal Scanner,Detect repos using LLM/RAG/OpenAI keywords,LeadDiscovery,MEDIUM,DONE,connectors/github_scanner.py,TRUE
+F004,Job Board Scraper,Scrape LinkedIn/Indeed for AI engineer job postings,LeadDiscovery,HIGH,DONE,connectors/job_board_scraper.py,TRUE
+F005,ProductHunt Monitor,Detect new AI-adjacent product launches,LeadDiscovery,MEDIUM,DONE,connectors/producthunt_monitor.py,TRUE
+F006,Reddit Monitor,Monitor entrepreneur subreddits for GenAI demand signals,LeadDiscovery,LOW,DONE,connectors/reddit_monitor.py,TRUE
+F007,Database Models,Pure Python dataclasses with SQLite schema,Database,HIGH,DONE,database/models.py,TRUE
+F008,DB Manager,Database connection manager and CRUD helper functions,Database,HIGH,DONE,database/db_manager.py,TRUE
+F009,Lead Qualification Agent,Score leads using weighted model; mark HIGH_VALUE_LEAD at >=60,LeadScoring,HIGH,DONE,agents/lead_scoring_agent.py,TRUE
+F010,Personalization Agent,Research company and generate personalized AI outreach message via Claude,Personalization,HIGH,DONE,agents/personalization_agent.py,TRUE
+F011,Outreach Agent,Format and save outreach messages to queue JSON without auto-sending,Outreach,HIGH,DONE,agents/outreach_agent.py,TRUE
+F012,Logger Utility,Rotating file logger for all agent activity and errors,Utils,HIGH,DONE,utils/logger.py,TRUE
+F013,Config Utility,Centralized config with env var loading and scoring weights,Utils,HIGH,DONE,utils/config.py,TRUE
+F014,Rate Limiter Utility,Token bucket rate limiter with retry and exponential backoff,Utils,HIGH,DONE,utils/rate_limiter.py,TRUE
+F015,Scheduler,Threading-based job scheduler for daily/hourly agent runs,Automation,MEDIUM,DONE,automation/scheduler.py,TRUE
+F016,Workflow Manager,Orchestrates full pipeline from discovery to outreach queue,Automation,MEDIUM,DONE,automation/workflow_manager.py,TRUE
+F017,Main Entry Point,CLI entry point to run full pipeline or individual agents,Core,MEDIUM,DONE,main.py,TRUE
+F018,Requirements File,Python dependencies file for reproducible install,Core,HIGH,DONE,requirements.txt,TRUE

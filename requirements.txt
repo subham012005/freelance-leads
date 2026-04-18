@@ -1,0 +1,30 @@
+# GenAI Freelance Lead Generation Agent — Requirements
+#
+# The agent uses a 3-tier fallback system per connector:
+#   Tier 1: API key           (fastest, most data)
+#   Tier 2: urllib scraping   (free, always available)
+#   Tier 3: Playwright browser (handles JS-heavy sites, bot-blocked pages)
+#
+# Tier 3 (browser) is installed automatically on first use if not present.
+# The agent works without ANY API keys — browser scraping handles everything.
+
+# ── Required (must install) ───────────────────────────────────────────────────
+beautifulsoup4>=4.12.0
+python-dotenv>=1.0.0
+lxml>=5.0.0
+
+# ── Tier 3 Browser (auto-installed on first browser fallback) ─────────────────
+# playwright>=1.40.0
+# After pip install playwright, also run: playwright install chromium
+
+# ── Optional API enhancements ────────────────────────────────────────────────
+# praw>=7.7.0          # Reddit Tier 1 — authenticated API
+
+# ── Installation ─────────────────────────────────────────────────────────────
+# pip install beautifulsoup4 python-dotenv lxml
+#
+# For Playwright (Tier 3 browser) — install manually for best results:
+# pip install playwright && playwright install chromium
+#
+# For Reddit Tier 1:
+# pip install praw
